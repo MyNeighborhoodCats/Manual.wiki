@@ -6,7 +6,12 @@ baseURL : localhost:3000/text/
 - @Get('/getEnding10') : String
 - @Get('/getEnding01') : String
 - @Get('/getEnding00') : String
-- @Get('/getCat1') : CatDto
+- @Get('/getCat1') : CatDto {
+	character1: string;
+	character2: string;
+	character3: string;
+	info: string;
+}
 - @Get('/getCat2') : CatDto
 - @Get('/getCat3') : CatDto
 - @Get('/getCat4') : CatDto
